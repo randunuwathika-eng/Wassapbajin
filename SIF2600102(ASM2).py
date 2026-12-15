@@ -33,6 +33,7 @@ books = []
 
 
 # 1. ADD BOOK
+print("welcome to bejing china libray system") 
 def add_book():
 
     print("\n--- ADD NEW BOOK ---")
