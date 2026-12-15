@@ -25,9 +25,9 @@ NEW
 """
 
 # ==========================================
-# LIBRARY BOOK MANAGEMENT SYSTEM
+# China BOOK MANAGEMENT SYSTEM
 # Computer Science - SIF015
-# Option A
+# Option e
 # ==========================================
 books = []
 
