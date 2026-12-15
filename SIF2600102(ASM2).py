@@ -172,33 +172,6 @@ def count_books():
     print("Total Books:", len(books))
     print("Available Books:", available)
     print("Issued Books:", issued)
-
-
-# 7. DELETE BOOK (ADDITIONAL FEATURE)
-def delete_book():
-
-    print("\n--- DELETE BOOK ---")
-
-    book_id = input("Enter Book ID to delete: ").strip()
-
-    for book in books:
-
-        if book["id"] == book_id:
-
-            if book["status"] == "Available":
-
-                books.remove(book)
-
-                print("Book deleted successfully!")
-
-            else:
-                print("Cannot delete an issued book!")
-
-            return
-
-    print("Book not found.")
-
-
 # 8. MAIN MENU
 def main():
 
@@ -236,9 +209,6 @@ def main():
 
         elif choice == "6":
             count_books()
-
-        elif choice == "7":
-            delete_book()
 
         elif choice == "8":
             print("\nThank you for using the Library System!")
